@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "contactlint"
+version = "0.1.0"
+description = "ContactLint 通讯录体检：纯本地、零依赖的通讯录检查 CLI（同号异名/同名多号/坏号码/坏邮箱，报告默认打码，合并清单人工拍板）"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[project.scripts]
+contactlint = "contactlint.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["contactlint*"]

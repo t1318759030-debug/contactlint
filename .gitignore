@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+合并清单.csv
+清洗副本.csv
+体检报告.md
